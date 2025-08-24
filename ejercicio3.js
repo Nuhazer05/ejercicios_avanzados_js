@@ -33,15 +33,13 @@ const users = [
   },
 ];
 
-const soundCounter = {}; // Objeto donde guardaremos el conteo
+const soundCounter = {};
 
 for (const user of users) {
   for (const sound in user.favoritesSounds) {
-    // Si no existe el sonido en el contador, lo inicializamos en 1
     if (!soundCounter[sound]) {
       soundCounter[sound] = 1;
     } else {
-      // Si ya existe, sumamos 1
       soundCounter[sound]++;
     }
   }
